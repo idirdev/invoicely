@@ -86,3 +86,25 @@ src/
 ## License
 
 This project is licensed under the MIT License.
+
+---
+
+## 🇫🇷 Français
+
+Générateur de factures professionnel avec aperçu en direct et export PDF. Créez, personnalisez et téléchargez des factures soignées en quelques secondes.
+
+### Fonctionnalités
+
+- **Créer des factures** — Remplissez les informations de l'entreprise, du client et les lignes d'articles
+- **Gestion des lignes** — Ajoutez, supprimez et modifiez les articles avec description, quantité et prix
+- **Calculs automatiques** — Sous-total, taxe et total mis à jour en temps réel
+- **Export PDF** — Téléchargez des factures PDF prêtes à l'emploi générées côté serveur
+- **Aperçu en direct** — Visualisez votre facture instantanément côté formulaire
+- **Multi-devise** — Support USD, EUR, GBP, CAD, AUD et JPY
+
+### Démarrage rapide
+
+```bash
+npm install
+npm run dev
+```
