@@ -1,7 +1,7 @@
 "use client";
 
 import { Invoice } from "@/lib/types";
-import { InvoiceTotals } from "@/lib/calculations";
+import { InvoiceTotals } from "@/lib/types";
 import { calcLineTotal, formatCurrency } from "@/lib/calculations";
 import { format, parseISO } from "date-fns";
 

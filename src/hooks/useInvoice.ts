@@ -2,7 +2,8 @@
 
 import { useState, useCallback, useMemo } from "react";
 import { Invoice, LineItem, CompanyInfo, ClientInfo } from "@/lib/types";
-import { calcInvoiceTotals, InvoiceTotals } from "@/lib/calculations";
+import { calcInvoiceTotals } from "@/lib/calculations";
+import { InvoiceTotals } from "@/lib/types";
 import { createDefaultInvoice, createBlankLineItem, generateInvoiceNumber } from "@/lib/templates";
 
 export function useInvoice() {

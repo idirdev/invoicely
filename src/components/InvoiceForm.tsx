@@ -1,7 +1,7 @@
 "use client";
 
 import { Invoice, LineItem, CompanyInfo as CompanyInfoType, ClientInfo as ClientInfoType } from "@/lib/types";
-import { InvoiceTotals } from "@/lib/calculations";
+import { InvoiceTotals } from "@/lib/types";
 import { formatCurrency } from "@/lib/calculations";
 import CompanyInfo from "./CompanyInfo";
 import ClientInfo from "./ClientInfo";

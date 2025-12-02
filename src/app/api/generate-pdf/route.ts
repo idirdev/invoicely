@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { renderToBuffer } from "@react-pdf/renderer";
+import { renderToBuffer, Document } from "@react-pdf/renderer";
 import { InvoicePDF } from "@/lib/pdf-generator";
 import { Invoice } from "@/lib/types";
 import React from "react";
@@ -24,11 +24,11 @@ export async function POST(request: NextRequest) {
     }
 
     // Generate PDF buffer
-    const pdfElement = React.createElement(InvoicePDF, { invoice });
+    const pdfElement = React.createElement(InvoicePDF, { invoice }) as React.ReactElement<React.ComponentProps<typeof Document>>;
     const buffer = await renderToBuffer(pdfElement);
 
     // Return PDF as downloadable file
-    return new NextResponse(buffer, {
+    return new NextResponse(buffer as unknown as BodyInit, {
       status: 200,
       headers: {
         "Content-Type": "application/pdf",
